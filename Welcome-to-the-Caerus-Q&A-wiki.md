@@ -1,0 +1,1 @@
+This wiki is used for discussions related to Project Caerus. To start a discussion, please simply create a new page and include the discussion topic or question in the subject.
